@@ -1,0 +1,3 @@
+# I asked the barista for something strong, so she handed me her resignation letter.
+
+[![bounty](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9) [![rank](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/Nghyuu/u-kangdanker-the-one-line-laugh-off-2ad8b2c9-entry/rank.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9) [![reward](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/Nghyuu/u-kangdanker-the-one-line-laugh-off-2ad8b2c9-entry/reward.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
