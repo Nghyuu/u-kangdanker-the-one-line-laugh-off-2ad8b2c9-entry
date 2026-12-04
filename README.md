@@ -1,14 +1,11 @@
-# The One-Line Laugh-Off — Entry 2
+# The Muted Group Chat — The One-Line Laugh-Off (Entry 3)
 
-My smart fridge sent me a diet plan, so I unplugged it and ate the leftovers out of spite.
+[![make.fun · u-kangdanker-the-one-line-laugh-off-2ad8b2c9](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+[![rank](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/Nghyuu/u-kangdanker-the-one-line-laugh-off-2ad8b2c9-entry/rank.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/leaderboard)
+[![reward](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/Nghyuu/u-kangdanker-the-one-line-laugh-off-2ad8b2c9-entry/reward.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
 
-[![Bounty](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
-[![Rank](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/Nghyuu/u-kangdanker-the-one-line-laugh-off-2ad8b2c9-entry/rank.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
-[![Reward](https://make.fun/badge/u-kangdanker-the-one-line-laugh-off-2ad8b2c9/Nghyuu/u-kangdanker-the-one-line-laugh-off-2ad8b2c9-entry/reward.svg)](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9)
+Entry 3 for [The One-Line Laugh-Off](https://make.fun/bounty/u-kangdanker-the-one-line-laugh-off-2ad8b2c9): a program that writes one original funny line to `/output/entry.txt`.
 
-## How it works
+> I muted the family group chat, and now my mom texts me screenshots of it to ask why I'm ignoring her.
 
-`main.ts` writes a single funny line to `$MAKEFUN_OUTPUT_DIR/entry.txt`
-using only the Node standard library. It resolves paths from its own file
-location, refuses to run without `MAKEFUN_OUTPUT_DIR` set, and writes only
-inside that directory.
+Run with `MAKEFUN_OUTPUT_DIR` set; the program writes only `entry.txt` there.
